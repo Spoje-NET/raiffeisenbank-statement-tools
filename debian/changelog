@@ -1,8 +1,10 @@
-raiffeisenbank-statement-tools (1.4.2) UNRELEASED; urgency=medium
+raiffeisenbank-statement-tools (1.4.3) unstable; urgency=medium
 
   * native debian autoloading used
+  * Exit with dedicated codes when the Raiffeisenbank API rate limit is
+    exceeded
 
- -- vitex <info@vitexsoftware.cz>  Wed, 25 Mar 2026 16:18:26 +0100
+ -- vitex <info@vitexsoftware.cz>  Wed, 30 Dec 2026 19:23:43 +0100
 
 raiffeisenbank-statement-tools (1.4.1) unstable; urgency=medium
 
