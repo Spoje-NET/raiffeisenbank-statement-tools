@@ -1,6 +1,8 @@
 #!groovy
 
-String[] distributions = ['debian:bookworm', 'debian:trixie', 'debian:forky', 'ubuntu:jammy', 'ubuntu:noble']
+// debian:forky is temporarily off: rbczpremiumapi >= 1.6 is not installable there (Guzzle 8).
+// Restore it once spoje#20957 is done.
+String[] distributions = ['debian:bookworm', 'debian:trixie', 'ubuntu:jammy', 'ubuntu:noble']
 
 String vendor = 'vitexsoftware'
 String imagePrefix = 'multiflexi-'
